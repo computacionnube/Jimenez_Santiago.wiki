@@ -9,7 +9,7 @@ El enlace de datos al control DataGridView es sencillo e intuitivo y en muchos c
 PROPIEDADES AccessibleDescription:
 Obtiene o establece la descripción del control que las aplicaciones cliente de accesibilidad utilizan.
  
-**AccesibleName : **Obtiene o establece el nombre del control que las aplicaciones cliente de accesibilidad utilizan.
+**AccesibleName : ** Obtiene o establece el nombre del control que las aplicaciones cliente de accesibilidad utilizan.
 **AllowDrop: **Obtiene o establece un valor que indica si el control puede aceptar los datos que el usuario arrastra al mismo.
 **AllowUserToAddRows:** Permitir al usuario añadir filas.
 **AllowUserToDeleteRows:** Permitir al usuario eliminar las filas.
