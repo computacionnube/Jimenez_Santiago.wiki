@@ -58,7 +58,7 @@ En la conformación de una base de datos se pueden seguir diferentes modelos y p
 
 Existen diferentes clasificaciones de las bases de datos, atendiendo a características puntuales:
 
-**Según su variabilidad. **Conforme a los procesos de recuperación y preservación de los datos, podemos hablar de:
+**Según su variabilidad.** Conforme a los procesos de recuperación y preservación de los datos, podemos hablar de:
 
 1. **Bases de datos estáticas.** Típicas de la inteligencia empresarial y otras áreas de análisis histórico, son bases de datos de sólo lectura, de las cuales se puede extraer información, pero no modificar la ya existente.
 
