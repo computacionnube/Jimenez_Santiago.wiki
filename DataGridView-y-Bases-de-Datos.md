@@ -5,10 +5,7 @@ Con el control DataGridView puede mostrar y editar los datos en tablas a partir 
 El enlace de datos al control DataGridView es sencillo e intuitivo y en muchos casos es tan fácil como establecer la propiedad DataSource. Cuando realiza el enlace a un origen de datos que contiene varias listas o tablas" establezca la propiedad DataMember  en una cadena que especifica la lista o tabla a la que se va a enlazar.
 
 **Principales Propiedades**
-
-PROPIEDADES AccessibleDescription:
-Obtiene o establece la descripción del control que las aplicaciones cliente de accesibilidad utilizan.
- 
+AccessibleDescription: Obtiene o establece la descripción del control que las aplicaciones cliente de accesibilidad utilizan.
 **AccesibleName : ** Obtiene o establece el nombre del control que las aplicaciones cliente de accesibilidad utilizan.
 **AllowDrop: **Obtiene o establece un valor que indica si el control puede aceptar los datos que el usuario arrastra al mismo.
 **AllowUserToAddRows:** Permitir al usuario añadir filas.
@@ -72,7 +69,7 @@ Existen diferentes clasificaciones de las bases de datos, atendiendo a caracter�
 
 3. **Directorios.** Listados enormes de datos personalizados o de direcciones de correo electrónico, números telefónicos, etc. Las empresas de servicios manejan enormes directorios clientelares, por ejemplo.
 
-4.  **Especializadas. **Bases de datos de información hiperespecializada o técnica, pensadas a partir de las necesidades puntuales de un público determinado que consume dicha información.
+4.  **Especializadas.** Bases de datos de información hiperespecializada o técnica, pensadas a partir de las necesidades puntuales de un público determinado que consume dicha información.
 
 
 
